@@ -4,6 +4,8 @@ Muse 安卓版（`com.facebook.aura`）只能换主题色，没有图片背景�
 
 真机测过：Muse 18.0.0.8.161，Android 15，KernelSU + LSPosed 2.2.1。
 
+先说清楚：这个模块必须有 root 才能用。LSPosed 本身就依赖 root，写图片到公共目录也要 su。没 root 的机器装了也跑不起来。免 root 的路子理论上有 LSPatch（把模块打进 Muse 的 APK 里），但要改签名、每次 Muse 更新都要重新打，还可能影响登录和完整性校验，我没测过，不敢写进可用方案里。
+
 ## 怎么用
 
 装 `app/release/MuseBgReplacer-v15.apk`，然后：
