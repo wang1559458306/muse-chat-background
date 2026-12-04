@@ -1,0 +1,20 @@
+# 构建产物
+build-tmp/
+*.class
+*.dex
+*.apk
+!app/release/*.apk
+
+# 签名
+*.keystore
+*.jks
+
+# IDE
+.idea/
+.vscode/
+*.iml
+local.properties
+
+# 系统
+.DS_Store
+Thumbs.db
